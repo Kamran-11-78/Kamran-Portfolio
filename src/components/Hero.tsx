@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Linkedin, Mail } from 'lucide-react';
-import lookingImage from "../assets/eww.png";
+import lookingImage from "../assets/dp.jpg";
 
 function Hero() {
   const [isVisible, setIsVisible] = useState(false);
