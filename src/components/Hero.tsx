@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Linkedin, Mail } from 'lucide-react';
+import lookingImage from "../assets/eww.png";
 
 function Hero() {
   const [isVisible, setIsVisible] = useState(false);
@@ -48,8 +49,9 @@ function Hero() {
             isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
           }`}
         >
-          <div className="w-72 h-72 md:w-96 md:h-96 bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center shadow-2xl">
-            <div className="text-white text-6xl md:text-8xl">👨‍💻</div>
+          <div className="w-72 h-72 md:w-96 md:h-96 rounded-full overflow-hidden shadow-2xl">
+            
+            <img src={lookingImage} alt="Kamran Mukaram" className="w-full h-full object-cover" />
           </div>
         </div>
       </div>
